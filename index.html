@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nona Khanom 💘</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- سایت اصلی -->
+    <div id="mainSite">
+
+        <header>
+            <div class="logo">N.</div>
+            <div class="header-text">A PRIVATE COLLECTION</div>
+            <div class="heart">♥</div>
+        </header>
+
+        <div class="music-control">
+            <button id="musicBtn" onclick="toggleMusic()">
+                ♫ PLAY MUSIC
+            </button>
+            <audio id="music" src="music.mp3" loop></audio>
+        </div>
+
+        <main>
+            <section class="hero">
+                <p class="subtitle">A LITTLE PIECE OF MY WORLD</p>
+                <h1>Nona <span>Khanom 💘</span></h1>
+
+                <p class="description">
+                    Every picture tells a story.<br>
+                    Every moment is a memory.
+                </p>
+
+                <div class="line"></div>
+
+                <a href="#gallery" class="explore">
+                    EXPLORE THE GALLERY ↓
+                </a>
+            </section>
+
+            <section class="gallery-section" id="gallery">
+                <p class="subtitle">COLLECTED MOMENTS</p>
+                <h2>Her <span>Gallery</span></h2>
+
+                <div class="gallery">
+                    <img src="images/nona1.jpg" alt="Nona">
+                    <img src="images/nona2.jpg" alt="Nona">
+                    <img src="images/nona3.jpg" alt="Nona">
+                    <img src="images/nona4.jpg" alt="Nona">
+                    <img src="images/nona5.jpg" alt="Nona">
+                    <img src="images/nona6.jpg" alt="Nona">
+                </div>
+            </section>
+
+            <section class="counter">
+                <p class="subtitle">OUR SPECIAL DAYS</p>
+                <h2>Every day is <span>special</span></h2>
+                <div id="days">♥</div>
+                <p>Days of beautiful memories</p>
+            </section>
+
+            <section class="message">
+                <div class="big-heart">♥</div>
+                <p class="subtitle">A LETTER FOR YOU</p>
+                <h2>Dear <span>Nona</span></h2>
+
+                <p>
+                    You make ordinary moments beautiful.
+                    <br>
+                    This little gallery is a collection
+                    <br>
+                    of moments I never want to forget.
+                    <br><br>
+                    You're my favorite memory. 💘
+                </p>
+            </section>
+        </main>
+
+        <footer>
+            MADE WITH LOVE ♥ FOR NONA
+        </footer>
+
+    </div>
+
+    <!-- نمایش تمام صفحه عکس -->
+    <div class="lightbox" id="lightbox">
+        <span class="close" onclick="closePhoto()">×</span>
+        <img id="lightboxImg" src="" alt="Nona">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+<button id="musicBtn">♫ Play Music</button>
+
+<audio id="bgMusic" loop>
+    <source src="music.mp3" type="audio/mpeg">
+</audio>
